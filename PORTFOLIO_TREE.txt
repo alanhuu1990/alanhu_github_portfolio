@@ -1,0 +1,41 @@
+alanhu_github_portfolio
+├── docs
+│   ├── case_studies
+│   │   ├── aerospace_pack_failure_analysis_sanitized.md
+│   │   └── portable_logger_sanitized.md
+│   ├── portfolio_overview.md
+│   └── visual_map.png
+├── guides
+│   ├── contributing.md
+│   ├── github_branching_strategy.md
+│   ├── licensing.md
+│   ├── portfolio_disclaimer.md
+│   └── redaction_checklist.md
+├── projects
+│   ├── battery-analytics-demo
+│   │   ├── data
+│   │   │   └── sample_cells.csv
+│   │   ├── notebooks
+│   │   │   └── analysis.py
+│   │   └── README.md
+│   ├── charging-controller-sim
+│   │   ├── docs
+│   │   │   └── telemetry.md
+│   │   ├── src
+│   │   │   └── sim.py
+│   │   └── README.md
+│   ├── embedded-esp32-can-logger
+│   │   ├── docs
+│   │   ├── src
+│   │   │   └── main.c
+│   │   └── README.md
+│   └── test-automation-sample
+│       ├── data
+│       │   └── input.csv
+│       ├── tools
+│       │   └── anvil_extractor_demo.py
+│       └── README.md
+├── .gitignore
+├── LICENSE
+├── README.md
+└── SECURITY.md
